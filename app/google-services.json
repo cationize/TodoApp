@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "12156697582",
+    "firebase_url": "https://jat-android-security-todoapp-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "jat-android-security-todoapp",
+    "storage_bucket": "jat-android-security-todoapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:12156697582:android:6807f6ce2c0e186d98acff",
+        "android_client_info": {
+          "package_name": "com.jatmiko.todoapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyALOmD35hbQRnvOdLCUbPWEeWaLQT68VBg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
